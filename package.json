@@ -1,0 +1,31 @@
+{
+  "name": "omegle-clone",
+  "version": "1.0.0",
+  "description": "WebRTC + WebSocket random video chat with matchmaking (Omegle-like)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "webrtc",
+    "websocket",
+    "video-chat",
+    "omegle",
+    "matchmaking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

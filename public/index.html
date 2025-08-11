@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stranger Chat - WebRTC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 5.94 2 10.8c0 2.539 1.382 4.8 3.563 6.276-.137.93-.522 2.588-1.74 3.813 0 0 2.23-.15 4.028-1.517.991.252 2.047.389 3.149.389 5.523 0 10-3.94 10-8.8C21.999 5.94 17.522 2 12 2z" fill="#6C5CE7"/></svg>
+        <span>Stranger Chat</span>
+        <small id="stats" class="stats">Online: 0 · In queue: 0</small>
+      </div>
+      <div class="controls">
+        <select id="language">
+          <option value="">Any language</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="bn">বাংলা</option>
+        </select>
+        <select id="topic">
+          <option value="">Any topic</option>
+          <option value="tech">Tech</option>
+          <option value="music">Music</option>
+          <option value="gaming">Gaming</option>
+          <option value="study">Study</option>
+        </select>
+        <button id="startBtn" class="primary">Start</button>
+        <button id="nextBtn" disabled>Next</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="video-panel">
+        <div class="video-wrapper remote">
+          <video id="remoteVideo" autoplay playsinline></video>
+          <div class="placeholder">Waiting for a stranger...</div>
+        </div>
+        <div class="video-wrapper local">
+          <video id="localVideo" autoplay playsinline muted></video>
+          <div class="controls-bar">
+            <button id="toggleMic" title="Toggle microphone">🎙️</button>
+            <button id="toggleCam" title="Toggle camera">🎥</button>
+            <button id="stopBtn" class="danger" title="Stop">⏹</button>
+          </div>
+        </div>
+      </section>
+      <section class="chat-panel">
+        <div id="chatLog" class="chat-log"></div>
+        <div class="chat-input">
+          <input id="chatMsg" type="text" placeholder="Type a message..." autocomplete="off" />
+          <button id="sendBtn">Send</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Built with WebRTC + WebSocket. Please be respectful. Report abuse with the flag icon.</small>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
